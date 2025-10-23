@@ -1,0 +1,21 @@
+/* Cores da página */
+:root {
+    --color-one:#73b4ff;
+    --color-two:#3a8be0;
+    --color-tree:#ffff;
+    --color-four:rgba(245,245,245);
+    --color-five:#333;
+    --color-six:#444;
+    --color-seven:#000000;
+    --color-eight:#f3f3f3f8;
+    --color-nine:rgba(0, 0, 0, 0.1);
+    --color-ten:#ff5370;
+    --color-eleven:#ff869a;
+    --color-twelve:rgba(0, 123, 255, 0.5);
+    --color-thirteen:#4caf50;
+    --color-fourteen:#2e7d32;
+    --color-fifteen:#54af597c;
+    --color-sixteen: #FA8072;
+}
+
+/*****/
